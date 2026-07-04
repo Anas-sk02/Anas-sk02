@@ -1,106 +1,189 @@
-<h1 align="center">Hi 👋, I'm Mohammad Anas</h1>
+<div align="center">
 
-<h3 align="center">Java Backend Developer | Spring Boot | MySQL | REST APIs | DSA</h3>
+# Hi 👋, I'm Mohammad Anas
 
-<p align="center">
-Passionate about building scalable backend applications, solving DSA problems, and continuously learning modern software development.
+### 🚀 Java Backend Developer | Spring Boot | REST APIs | MySQL | DSA
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Java+Backend+Developer;Spring+Boot+%7C+REST+APIs+%7C+MySQL;Always+Learning+%26+Building;Open+to+Internship+Opportunities" />
+
+<p>
+<img src="https://komarev.com/ghpvc/?username=Anas-sk02&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
+
+</div>
+
+---
+
+# 💫 About Me
+
+💻 Passionate about Backend Development using Java & Spring Boot
+
+🌱 Currently Learning
+
+- Spring Boot
+- Microservices
+- Docker
+- Redis
+- System Design
+
+🧠 Solved **100+ DSA Problems**
+
+🎯 Goal
+
+Become a Software Engineer at a Product-Based Company.
+
+---
+
+# 🛠 Tech Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css,mysql" />
+</p>
+
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=spring,nodejs" />
+</p>
+
+### Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,supabase" />
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,idea" />
 </p>
 
 ---
 
-## 🚀 About Me
+# 🚀 Featured Projects
 
-- 🌱 Currently learning **Spring Boot, Microservices, Docker & System Design**
-- 💻 Building real-world backend projects
-- 📚 Solved **100+ DSA Problems**
-- 🎯 Goal: Become a Software Engineer
-- ⚡ Love Java, Backend Development & Problem Solving
+## 📚 StudyFlow AI
 
----
+> AI-powered study planner designed to improve productivity.
 
-## 🛠 Tech Stack
+### Features
 
-### Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
-
-### Backend
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-black?style=for-the-badge)
-
-### Database
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Frontend
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)
-
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
-![Postman](https://img.shields.io/badge/Postman-orange?style=for-the-badge&logo=postman)
-![VS Code](https://img.shields.io/badge/VS_Code-blue?style=for-the-badge&logo=visualstudiocode)
-
----
-
-## 📌 Featured Projects
-
-### 📚 StudyFlow AI
-AI-powered Study Planner with:
 - Authentication
-- PDF Summarizer
-- Task Manager
+- Dashboard
+- PDF Notes
+- AI Summarizer
+- Task Management
 - Calendar
 - Pomodoro Timer
 - Notes
-- Dashboard
+- Analytics
+
+Tech Stack
+
+Next.js • TypeScript • Supabase • MySQL • Tailwind CSS
 
 ---
 
-### 📊 Customer Behavior Analysis
+## 📊 Customer Behavior Analysis
 
-Python + SQL + Power BI dashboard for customer insights and visualization.
+Customer analytics dashboard using
+
+- Python
+- Pandas
+- SQL
+- Power BI
+- Data Visualization
 
 ---
 
-### 💼 Java Backend Projects
+## ☕ Spring Boot Backend
 
-- Spring Boot REST APIs
+Backend projects featuring
+
+- REST APIs
 - JWT Authentication
-- MySQL Integration
-- CRUD Applications
+- CRUD Operations
+- MySQL
+- JPA/Hibernate
 
 ---
 
-## 📈 GitHub Stats
+# 📈 GitHub Analytics
 
-![](https://github-readme-stats.vercel.app/api?username=Anas-sk02&show_icons=true&theme=tokyonight)
+<div align="center">
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=Anas-sk02&theme=tokyonight)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Anas-sk02&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Anas-sk02&layout=compact&theme=tokyonight)
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anas-sk02&layout=compact&theme=tokyonight&hide_border=true"/>
 
----
+</div>
 
-## 🎯 2026 Goals
+<div align="center">
 
-- ✅ Master Spring Boot
-- ✅ Learn Microservices
-- ✅ Learn Docker
-- ✅ Learn Redis
-- ✅ Learn Kafka
-- ✅ Crack Product Based Companies
+<img src="https://github-readme-streak-stats.herokuapp.com?user=Anas-sk02&theme=tokyonight&hide_border=true"/>
+
+</div>
 
 ---
 
-## 🤝 Connect With Me
+# 🏆 GitHub Trophies
 
-- LinkedIn *(Add your profile)*
-- Email: *(Add your email)*
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Anas-sk02&theme=algolia&no-frame=true&margin-w=15&row=1"/>
+
+</div>
 
 ---
 
-⭐ Thanks for visiting my profile!
+# 📚 Currently Learning
+
+- Spring Boot Security
+- JWT Authentication
+- Docker
+- Redis
+- Kafka
+- Microservices
+- AWS Basics
+
+---
+
+# 🎯 2026 Goals
+
+✅ Build 10+ Production Projects
+
+✅ Master Spring Boot
+
+✅ Learn System Design
+
+✅ Contribute to Open Source
+
+✅ Crack Product-Based Companies
+
+---
+
+# 🤝 Connect With Me
+
+<p align="left">
+
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+<img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://skillicons.dev/icons?i=gmail" />
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+*"Code. Learn. Build. Repeat."*
+
+</div>
